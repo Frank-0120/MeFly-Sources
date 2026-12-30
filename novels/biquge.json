@@ -1,0 +1,21 @@
+{
+  "name": "笔趣阁",
+  "url": "https://www.biquge365.net",
+  "rules": {
+    "mode": "html",
+    "searchUrl": "https://www.biquge365.net/s.php",
+    "searchMethod": "POST",
+    "searchBody": "type=articlename&s={{kw}}&submit=",
+    "searchList": "ul.search li:not(.fen)",
+    "searchId": ".name a",
+    "searchIdRegex": "/book/(\\d+)",
+    "searchName": ".name a",
+    "searchAuthor": ".zuo",
+    "tocUrl": "https://www.biquge365.net/newbook/{{id}}/",
+    "tocList": ".info a[href*=\"/chapter/\"]:not(:contains(\"开始阅读\"))",
+    "contentUrl": "https://www.biquge365.net{{chapterId}}",
+    "contentText": ".txt",
+    "contentTitle": "h1",
+    "contentDropRegex": "biquge365\\.net|一秒记住|笔趣阁.*无弹窗"
+  }
+}
