@@ -1,0 +1,26 @@
+{
+  "name": "番茄小说",
+  "url": "https://oiapi.net/api/FqRead",
+  "rules": {
+    "searchUrl": "https://oiapi.net/api/FqRead",
+    "searchMethod": "POST",
+    "searchBody": "{\"method\":\"search\",\"keyword\":\"{{kw}}\"}",
+    "searchList": "data.items",
+    "searchId": "id",
+    "searchName": "title",
+    "searchAuthor": "author",
+    "searchCover": "thumb",
+    "searchIntro": "abstract",
+    "tocUrl": "https://oiapi.net/api/FqRead",
+    "tocMethod": "POST",
+    "tocBody": "{\"method\":\"chapters\",\"id\":\"{{id}}\"}",
+    "tocList": "data.volumes.*.chapters",
+    "tocTitle": "title",
+    "tocId": "$index",
+    "contentUrl": "https://oiapi.net/api/FqRead",
+    "contentMethod": "POST",
+    "contentBody": "{\"method\":\"chapter\",\"id\":\"{{id}}\",\"chapter\":\"{{chapterIndex}}\"}",
+    "contentText": "data.items.0.content",
+    "contentTitle": "data.items.0.chapter_title"
+  }
+}
